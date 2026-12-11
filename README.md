@@ -1,0 +1,34 @@
+# ostrakon-ioc
+
+Indicators from cases published on [ostrakonosint.com](https://ostrakonosint.com): attacker addresses and scam domains, each with its role and how confident the finding is.
+
+## What is here and what is not
+
+- **Included:** addresses of attackers, collectors and intermediaries on the counterparty side, and scam domains, as published on the case page.
+- **Never included:** victims. A victim's address stays out of every public list.
+- **Services** (exchanges, bridges, swap and OTC desks) are not listed as attackers: a deposit at a service says nothing about the service.
+- Domains are defanged (`hxxps://example[.]tld`): do not visit them.
+
+## Format
+
+One CSV per case in `cases/`, with these columns:
+
+| Column | Content |
+|---|---|
+| `case` | Case identifier, same as the page on the site |
+| `network` | Blockchain or `web` for domains |
+| `indicator` | Full address, or defanged domain |
+| `type` | `address`, `contract`, `domain` |
+| `role` | What it does in the case |
+| `confidence` | `documented fact` or `strong inference` |
+| `first_seen_utc` | Date of the first on-chain event that ties it to the case, UTC |
+| `reference` | Link to the case page |
+
+`all.csv` joins every case.
+
+## Use
+
+Data under [CC BY 4.0](LICENSE.txt): free to use, with a link back to the case page. Findings are graded: read the case page before acting on a `strong inference`.
+A wrong entry? Write to contact@ostrakonosint.com with the evidence: corrections are logged with a date.
+
+I never contact anyone first and never offer fund recovery.
