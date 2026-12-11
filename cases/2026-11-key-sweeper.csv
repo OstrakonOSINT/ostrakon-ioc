@@ -1,0 +1,3 @@
+case,network,indicator,type,role,confidence,first_seen_utc,reference
+key-sweeper-2026,solana,6yUifWoguTM3S8HdTtUvdLXJZXrL5WRh9HD9SFwY4tbP,address,Solana collector that received the theft shown in the public post that started this research,documented fact,2026-11-22,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,HkXMkDsYQYDxFH3iWyLE2PY34Twn4xcbrC6u86ePmLFJ,address,Solana consolidator collecting from the other collectors,strong inference,2026-11-22,https://ostrakonosint.com/case-key-sweeper

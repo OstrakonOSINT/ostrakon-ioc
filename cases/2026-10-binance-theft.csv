@@ -1,0 +1,3 @@
+case,network,indicator,type,role,confidence,first_seen_utc,reference
+binance-theft-2026,ethereum,0x7c8601d4645b93cea45f71e118a729332e6b5ca0,address,Sent the delegation and the calls that emptied the wallet,documented fact,2026-10-29,https://ostrakonosint.com/case-binance-2026
+binance-theft-2026,ethereum,0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c,address,Received the drained funds,documented fact,2026-10-29,https://ostrakonosint.com/case-binance-2026

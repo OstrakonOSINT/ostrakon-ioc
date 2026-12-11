@@ -1,4 +1,8 @@
 case,network,indicator,type,role,confidence,first_seen_utc,reference
+binance-theft-2026,ethereum,0x7c8601d4645b93cea45f71e118a729332e6b5ca0,address,Sent the delegation and the calls that emptied the wallet,documented fact,2026-10-29,https://ostrakonosint.com/case-binance-2026
+binance-theft-2026,ethereum,0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c,address,Received the drained funds,documented fact,2026-10-29,https://ostrakonosint.com/case-binance-2026
+key-sweeper-2026,solana,6yUifWoguTM3S8HdTtUvdLXJZXrL5WRh9HD9SFwY4tbP,address,Solana collector that received the theft shown in the public post that started this research,documented fact,2026-11-22,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,HkXMkDsYQYDxFH3iWyLE2PY34Twn4xcbrC6u86ePmLFJ,address,Solana consolidator collecting from the other collectors,strong inference,2026-11-22,https://ostrakonosint.com/case-key-sweeper
 tron-pqc-migration-2026,bnb-chain,0xeC6D6f8c5ba61B3663d9160F19f4FdA4D17b161C,contract,Panel contract read by the scam page to find its control server (EtherHiding),documented fact,2026-10-26,https://ostrakonosint.com/case-tron-pqc
 tron-pqc-migration-2026,bnb-chain,0xE60Ae979d7e9aC131fec77B2Be6E187C06c5b611,address,Created both panel contracts and set every server address,documented fact,2026-10-02,https://ostrakonosint.com/case-tron-pqc
 tron-pqc-migration-2026,ethereum;monad;flare,0x5aff449b63c033df386af0c45384cd20c5918dbf,address,Funded the contract creator through Relay; collects funds on Ethereum Monad and Flare,strong inference,2026-10-02,https://ostrakonosint.com/case-tron-pqc
