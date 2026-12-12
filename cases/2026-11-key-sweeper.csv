@@ -1,3 +1,26 @@
 case,network,indicator,type,role,confidence,first_seen_utc,reference
 key-sweeper-2026,solana,6yUifWoguTM3S8HdTtUvdLXJZXrL5WRh9HD9SFwY4tbP,address,Solana collector that received the theft shown in the public post that started this research,documented fact,2026-11-22,https://ostrakonosint.com/case-key-sweeper
 key-sweeper-2026,solana,HkXMkDsYQYDxFH3iWyLE2PY34Twn4xcbrC6u86ePmLFJ,address,Solana consolidator collecting from the other collectors,strong inference,2026-11-22,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,GKQhxrQdvKoefPt7fqP4Hj1ymHxnvGSD8Qauj8VwsaM8,address,"Solana collector, received wallets emptied with their own keys",strong inference,2026-10-11,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,7xkwdvMs7KhGxfoJoow2AVNQzQY3evLXuSqoDRWgvAYD,address,"Solana collector, received wallets emptied with their own keys",strong inference,2026-11-08,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,3LbyxNE5zYn6XeDasq1qbwPqTuTo14GkfUK23geqSNnc,address,"Solana collector, received wallets emptied with their own keys",strong inference,2026-11-08,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,U1qMU43LYsWcmWbWusvHuLBM7iEFiQYceUz6SiTFD1X,address,"Solana collector, received wallets emptied with their own keys",strong inference,2026-11-23,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,solana,4P1qy7JKhYNcxcAQGDdHxMGzBU7EGNo2piEuNQj9tSMQ,address,"Solana collector, received wallets emptied with their own keys",strong inference,2026-11-25,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0x73a92d840c60cb93ffb883c29561891aab011f99,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-10-11,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0x3e8b2c6610f38d9c7c7d90b2f65a4edf6b3f96da,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-10-31,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0xD39A8302ecfA0697B28834BEbcAf1E0BEEB7E9f3,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-11-08,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0x20c7534D08e986D8908b9FF7155053e863c385a3,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-11-08,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0x7c2336Ded6f9A57D615391B5AfFECA7Ec495A334,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-11-18,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0xc75a70D9181a8D320b779Ee404e65e858732A08e,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-11-18,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0x507979500E87D2F290FcFc690380F45233244809,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-11-22,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,evm,0x19eB850C4812B2AF3Cd84fc99B9339f80AB0B896,address,"EVM collector, received wallets emptied with their own keys",strong inference,2026-11-23,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,tron,TUBVncy2vEvX3nQkNH6Aqw2Qzd9ctd34Z6,address,"Tron collector, received wallets emptied with their own keys",strong inference,2026-10-11,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qs6phu90dydp0vx6fk9hx6pf62pju5a2lcrz7fv,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-10-01,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qlr5ykltcqccvg9lmksun8ztxt09ax5dhtp7fjm,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-10-21,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qxpu5w8lt6tshxfcgxww6ycx2s8alr3w5n2ktr3,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-10-26,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qlw37x7q2f936re30t9evl6vqkyuhp8pw8zdqqe,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-10-29,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qz9yk4vxstg3r5engpr6zjy2y7kdxm0a89037wx,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-11-09,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1q5jn9l4kz7y7g3n3jmg34esnc5mc7pyqnytayj3,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-11-12,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qyh2h2vmnll390p8grx58w8c3u0np5s9sxmrafp,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-11-18,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qthtasm7p7sxm9rrnkpffv8w84k93a74dut69f9,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-11-18,https://ostrakonosint.com/case-key-sweeper
+key-sweeper-2026,bitcoin,bc1qtmmjft8heyvp4s0l4wfrl88twjnmdl756l0qcm,address,"Bitcoin collector, received wallets emptied with their own keys",strong inference,2026-11-25,https://ostrakonosint.com/case-key-sweeper

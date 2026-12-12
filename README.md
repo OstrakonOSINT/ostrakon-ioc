@@ -7,6 +7,7 @@ Indicators from cases published on [ostrakonosint.com](https://ostrakonosint.com
 - **Included:** addresses of attackers, collectors and intermediaries on the counterparty side, and scam domains, as published on the case page.
 - **Never included:** victims. A victim's address stays out of every public list.
 - **Services** (exchanges, bridges, swap and OTC desks) are not listed as attackers: a deposit at a service says nothing about the service.
+- **An address that paid a collector is a victim, not an accomplice.** Do not flag the senders.
 - Domains are defanged (`hxxps://example[.]tld`): do not visit them.
 
 ## Format
@@ -16,7 +17,7 @@ One CSV per case in `cases/`, with these columns:
 | Column | Content |
 |---|---|
 | `case` | Case identifier, same as the page on the site |
-| `network` | Blockchain or `web` for domains |
+| `network` | Blockchain, or `web` for domains. `evm`: the same address was used on several EVM chains |
 | `indicator` | Full address, or defanged domain |
 | `type` | `address`, `contract`, `domain` |
 | `role` | What it does in the case |
