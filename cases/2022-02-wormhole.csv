@@ -1,0 +1,4 @@
+case,network,indicator,type,role,confidence,first_seen_utc,reference
+wormhole-2022,ethereum,0x629e7da20197a5429d30da36e77d06cdf796b71a,address,Took 93750 ETH from the Wormhole bridge on 2 Feb 2022; later borrowed against it on Maker until the 21 Feb 2023 recovery,documented fact,2022-02-02,https://ostrakonosint.com/case-wormhole
+wormhole-2022,ethereum,0x8184ef7a6e54c72f56577a45adc5aed68037af51,address,Second attacker address; funded by the attacker; withdrew 2901593.74 USDC from the bridge and sent the proceeds to the attacker,strong inference,2023-01-14,https://ostrakonosint.com/case-wormhole
+wormhole-2022,ethereum,0x4288382dd4e559dc79dc62595ff27251c7c7a2f2,contract,Attacker's Maker proxy contract (DSProxy) that held the vaults,documented fact,2023-01-23,https://ostrakonosint.com/case-wormhole

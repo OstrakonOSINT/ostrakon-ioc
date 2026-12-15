@@ -1,0 +1,2 @@
+case,network,indicator,type,role,confidence,first_seen_utc,reference
+bittensor-2024,bittensor,5FbWTraF7jfBe5EvCmSThum85htcrEsCzwuFjG3PukTUQYot,address,Collector of the 2 July 2024 drain wave; created that day; received the drained TAO and paid almost all of it out the same evening,documented fact,2024-07-02,https://ostrakonosint.com/case-bittensor

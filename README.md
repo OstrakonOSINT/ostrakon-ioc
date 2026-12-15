@@ -25,11 +25,11 @@ One CSV per case in `cases/`, with these columns:
 | `first_seen_utc` | Date of the first on-chain event that ties it to the case, UTC |
 | `reference` | Link to the case page |
 
-`all.csv` joins every case.
+`all.csv` joins every case. Every change is listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Use
 
 Data under [CC BY 4.0](LICENSE.txt): free to use, with a link back to the case page. Findings are graded: read the case page before acting on a `strong inference`.
-A wrong entry? Write to contact@ostrakonosint.com with the evidence: corrections are logged with a date.
+A wrong entry? Write to contact@ostrakonosint.com with the evidence: corrections are logged with a date in [CHANGELOG.md](CHANGELOG.md).
 
 I never contact anyone first and never offer fund recovery.

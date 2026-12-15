@@ -1,0 +1,26 @@
+# Changelog
+
+Every change to the indicators, with its date (UTC). Published entries are not edited.
+
+## 2026-12-15
+
+- Added 38 indicators from four case pages, counterparty side only:
+  - `cases/2022-02-wormhole.csv`: Wormhole bridge exploit (3 indicators).
+  - `cases/2024-05-wbtc-poisoning.csv`: WBTC address poisoning (16 indicators).
+  - `cases/2024-07-bittensor.csv`: Bittensor drain of 2 July 2024 (1 indicator).
+  - `cases/2026-09-stakeconsole.csv`: fake Stake site and programs on Solana (18 indicators).
+- Tron PQC case (published earlier today): added the control server and the earlier panel contract; reworded two roles to match the case page.
+
+## 2026-12-13
+
+- Removed the key-sweeper indicators while the case was under review.
+
+## 2026-12-12
+
+- Added 23 key-sweeper collectors (strong inference).
+- README: addresses that paid a collector are to be treated as victims, not accomplices.
+
+## 2026-12-11
+
+- First release: Tron PQC migration scam indicators (CC BY 4.0).
+- Added key-sweeper and Binance theft indicators.
