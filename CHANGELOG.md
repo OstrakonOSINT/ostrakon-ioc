@@ -4,6 +4,7 @@ Every change to the indicators, with its date (UTC). Published entries are not e
 
 ## 2026-12-18
 
+- Binance theft: added 4 attacker NEAR accounts, all emptied (strong inference), that received NEAR from the attacker's Aurora address on 18 December and spread it to new accounts and toward Kraken deposit accounts.
 - Binance theft: added 10 attacker Bitcoin addresses, all emptied (strong inference), that received or gathered withdrawals from Kraken on 17 and 18 December, when the attacker deposited NEAR there.
 
 ## 2026-12-15
