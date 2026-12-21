@@ -2,6 +2,16 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2026-12-21
+
+- Binance theft: added 162 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 6 new entries on the case page:
+  - 13 on Ethereum, Tron and Bitcoin from the rehearsal and the first hours (29 and 30 October);
+  - 17 on Ethereum that received or spread Bitget Wallet bridge payouts toward addresses on the FBI and Elliptic lists (30 October to 4 November);
+  - 44 on Tron that received the TRX the attacker withdrew from JustLend, most of it sent on to HitBTC (31 October and 1 November);
+  - 50 on Solana, Avalanche and Bitcoin that moved USDC to Avalanche and AVAX to THORChain toward Bitcoin (3 and 4 November);
+  - 23 on Solana, Ethereum and Arbitrum that moved USDC out of Solana to Ethereum, Hyperliquid and Chainflip (3 and 4 November);
+  - 15 on Bitcoin from the 5 BTC cuts of 19 December and the address that gathered coinjoin outputs on 20 December.
+
 ## 2026-12-18
 
 - Binance theft: added 4 more emptied attacker Bitcoin addresses (strong inference): 2 cuts of 5 BTC that entered a coinjoin on 18 December, a 26 BTC reserve held since 17 December and an address that received 0.01 BTC from it.
