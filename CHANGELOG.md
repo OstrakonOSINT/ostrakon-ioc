@@ -11,6 +11,7 @@ Every change to the indicators, with its date (UTC). Published entries are not e
   - 50 on Solana, Avalanche and Bitcoin that moved USDC to Avalanche and AVAX to THORChain toward Bitcoin (3 and 4 November);
   - 23 on Solana, Ethereum and Arbitrum that moved USDC out of Solana to Ethereum, Hyperliquid and Chainflip (3 and 4 November);
   - 15 on Bitcoin from the 5 BTC cuts of 19 December and the address that gathered coinjoin outputs on 20 December.
+- Binance theft: added 4 named attacker accounts on NEAR, all holding less than $5 (strong inference), that swapped the attacker's NEAR and deposited 69,902 wNEAR to Aurora on 11 December.
 
 ## 2026-12-18
 
