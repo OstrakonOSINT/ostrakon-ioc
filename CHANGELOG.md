@@ -2,6 +2,10 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2026-12-22
+
+- Binance theft: corrected the date in the role of 2 Avalanche addresses (4 Nov, not 3 Nov); `first_seen_utc` was already right. README: the `case` column is a stable identifier, not the page name; note on quoted fields.
+
 ## 2026-12-21
 
 - Binance theft: added 162 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 6 new entries on the case page:

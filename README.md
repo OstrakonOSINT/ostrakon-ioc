@@ -16,7 +16,7 @@ One CSV per case in `cases/`, with these columns:
 
 | Column | Content |
 |---|---|
-| `case` | Case identifier, same as the page on the site |
+| `case` | Stable case identifier; the case page is in `reference` |
 | `network` | Blockchain, or `web` for domains. `evm`: the same address was used on several EVM chains |
 | `indicator` | Full address, or defanged domain |
 | `type` | `address`, `contract`, `domain` |
@@ -24,6 +24,8 @@ One CSV per case in `cases/`, with these columns:
 | `confidence` | `documented fact` or `strong inference` |
 | `first_seen_utc` | Date of the first on-chain event that ties it to the case, UTC |
 | `reference` | Link to the case page |
+
+Fields that contain a comma are quoted (RFC 4180): read the files with a CSV parser, not by splitting on commas. EVM addresses are lowercase unless the case page shows them otherwise.
 
 `all.csv` joins every case. Every change is listed in [CHANGELOG.md](CHANGELOG.md).
 
