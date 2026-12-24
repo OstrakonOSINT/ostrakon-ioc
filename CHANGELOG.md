@@ -2,6 +2,13 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2026-12-24
+
+- Binance theft: added 386 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 3 new entries on the case page:
+  - 207 on Solana: 43 that paid stolen SOL into the Privacy Cash mixer and 164 that withdrew SOL from it and sent the proceeds to 1 swap service (3 and 4 November);
+  - 137 on Tron from the machine of 27 mixers that moved the USDT bought with the attacker's TRX (31 October to 4 November);
+  - 42 on Tron that paid Relay with USDT bought with the attacker's TRX; the funds passed through Lighter accounts to Ethereum (31 October).
+
 ## 2026-12-22
 
 - Binance theft: corrected the date in the role of 2 Avalanche addresses (4 Nov, not 3 Nov); `first_seen_utc` was already right. README: the `case` column is a stable identifier, not the page name; note on quoted fields.
