@@ -12,6 +12,10 @@ Every change to the indicators, with its date (UTC). Published entries are not e
   - 28 on Tron that ran 2 further mixers or carried USDT and USDD toward Chainflip and deBridge;
   - 1 on Ethereum and 3 on Bitcoin that received those funds, up to a payment of 10 BTC.
 
+- Binance theft: added 161 attacker addresses on Bitcoin, all emptied (strong inference), from 1 new entry on the case page (14 to 16 December):
+  - 147 that paid for 24 payments of exactly 10 BTC;
+  - 14 that held the change of those payments, or were spent together with it.
+
 ## 2026-12-24
 
 - Binance theft: added 386 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 3 new entries on the case page:
