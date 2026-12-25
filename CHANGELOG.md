@@ -2,6 +2,12 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2026-12-25
+
+- Binance theft: added 15 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 2 new entries on the case page:
+  - 6 on Bitcoin, Ethereum and Tron that moved funds to and from a swap service (1 and 2 December);
+  - 9 on Ethereum and Bitcoin that paid a bridge in WBTC or received its payouts in Bitcoin (15 December).
+
 ## 2026-12-24
 
 - Binance theft: added 386 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 3 new entries on the case page:
