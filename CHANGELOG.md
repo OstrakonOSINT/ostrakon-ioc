@@ -8,6 +8,10 @@ Every change to the indicators, with its date (UTC). Published entries are not e
   - 6 on Bitcoin, Ethereum and Tron that moved funds to and from a swap service (1 and 2 December);
   - 9 on Ethereum and Bitcoin that paid a bridge in WBTC or received its payouts in Bitcoin (15 December).
 
+- Binance theft: added 32 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 1 new entry on the case page (1 to 18 November):
+  - 28 on Tron that ran 2 further mixers or carried USDT and USDD toward Chainflip and deBridge;
+  - 1 on Ethereum and 3 on Bitcoin that received those funds, up to a payment of 10 BTC.
+
 ## 2026-12-24
 
 - Binance theft: added 386 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 3 new entries on the case page:
