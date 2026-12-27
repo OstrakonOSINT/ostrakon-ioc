@@ -2,6 +2,10 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2026-12-27
+
+- Binance theft: added 201 addresses on Bitcoin, all emptied (strong inference), from 1 new entry on the case page (17 to 26 November): they received payments of exactly 10 BTC from an operator who controls funds of the attacker's.
+
 ## 2026-12-25
 
 - Binance theft: added 15 attacker addresses, all emptied or holding less than $1,000 (strong inference), from 2 new entries on the case page:
