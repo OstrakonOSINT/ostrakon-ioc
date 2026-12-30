@@ -1,0 +1,3 @@
+case,network,indicator,type,role,confidence,first_seen_utc,reference
+bittensor-pq-drain-2026,bittensor,5GnZ9yNhFP6jvDbGEmSPpdE7cxwVN1w2N7hAKVATQ8GQgXJJ,address,Received the TAO of the first account emptied and passed all of it on; empty,strong inference,2026-12-30,https://ostrakonosint.com/case-bittensor-pq
+bittensor-pq-drain-2026,ethereum;base;metis,0x8e7c1e1f2e9e3dde473034d4cb0480987d3954da,address,Received METIS minted without backing on 15 December and the Kai Finance proceeds on 20 December; emptied on 30 December,strong inference,2026-12-15,https://ostrakonosint.com/case-bittensor-pq

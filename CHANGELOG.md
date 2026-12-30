@@ -2,6 +2,10 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2026-12-30
+
+- New case, ongoing: Bittensor drain of 30 December 2026. Added 2 addresses, both empty (strong inference). Addresses that still hold funds the operator can move are left out.
+
 ## 2026-12-27
 
 - Binance theft: added 201 addresses on Bitcoin, all emptied (strong inference), from 1 new entry on the case page (17 to 26 November): they received payments of exactly 10 BTC from an operator who controls funds of the attacker's.
