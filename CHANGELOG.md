@@ -6,6 +6,8 @@ Every change to the indicators, with its date (UTC). Published entries are not e
 
 - Bittensor drain of 30 December 2026: added 2 addresses, both emptied on 30 December (strong inference). They belong to the trail before the drain: METIS minted without backing on 15 December, and the proceeds of an account on Fuel on 24 December.
 
+- Bittensor drain of 30 December 2026: added the collection account on Bittensor, empty (strong inference). It was left out while it still held funds; the team has since recovered them.
+
 ## 2026-12-30
 
 - New case, ongoing: Bittensor drain of 30 December 2026. Added 2 addresses, both empty (strong inference). Addresses that still hold funds the operator can move are left out.
