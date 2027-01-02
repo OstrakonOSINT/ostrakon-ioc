@@ -2,6 +2,10 @@
 
 Every change to the indicators, with its date (UTC). Published entries are not edited.
 
+## 2027-01-02
+
+- Binance theft: added 2 addresses on Bitcoin, both emptied (strong inference), from 1 new entry on the case page (1 to 2 January): they sent the attacker's Bitcoin to Hyperliquid. The Hyperliquid account and the address that received the last change still hold funds and are left out.
+
 ## 2027-01-01
 
 - Bittensor drain of 30 December 2026: added 2 addresses, both emptied on 30 December (strong inference). They belong to the trail before the drain: METIS minted without backing on 15 December, and the proceeds of an account on Fuel on 24 December.
