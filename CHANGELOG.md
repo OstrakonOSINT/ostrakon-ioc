@@ -4,6 +4,7 @@ Every change to the indicators, with its date (UTC). Published entries are not e
 
 ## 2027-01-02
 
+- Binance theft: added 6 addresses, 5 on Bitcoin and 1 on Ethereum, all emptied (strong inference), from 2 new entries on the case page (18 December to 2 January): 4 of them link 5.00 BTC that entered a coinjoin on 18 December to the same amount that came out of it, and 2 passed on the attacker's Bitcoin on 2 January. Addresses and accounts that still hold funds are left out.
 - Binance theft: added 2 addresses on Bitcoin, both emptied (strong inference), from 1 new entry on the case page (1 to 2 January): they sent the attacker's Bitcoin to Hyperliquid. The Hyperliquid account and the address that received the last change still hold funds and are left out.
 - Binance theft: added 12 addresses, 11 on Bitcoin and 1 on Ethereum, all emptied (strong inference), from 1 new entry on the case page (2 January): they held the attacker's funds until these were gathered on 3 new addresses. 1 of the 12 had gathered coinjoin outputs. The 3 new addresses still hold the funds and are left out.
 
